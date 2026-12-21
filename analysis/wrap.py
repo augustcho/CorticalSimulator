@@ -62,7 +62,7 @@ def legend(items,y):
  for (t,k),w in zip(items,widths):line(x,y-3,x+17,y-3,k,1.7);text(x+22,y,t,8,ink,False,'left');x+=w
 for n in (6,7):
  start(n,[220,384,662][n-6]);crop(0,0,W0,H0,0,0,516);finish()
-for id in ['S1']:
+for id in (['S1'] if Path('s1base.pdf').exists() else []):
  start(id,338)
  for j in range(2):
   for i,s in enumerate((['Low intensity','Medium intensity','High intensity'] if id=='S1' else ['S = 50','S = 80','S = 100'])):head(4+172*i,15+168*j,chr(65+3*j+i),s)

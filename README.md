@@ -8,6 +8,10 @@ Simulations [1](simulation_1.m) and [2](simulation_2.m) compare the model (solid
 
 This is the NCAN-hosted fork of [`augustcho/CorticalSimulator`](https://github.com/augustcho/CorticalSimulator). The original source history and MIT License are preserved.
 
+## Reproduce Figures 6–8 and S5–S9
+
+[Setup and figure guide](analysis/README.md) · With Python dependencies and Poppler installed, run `python analysis/reproduce.py` from the repository root. Eight PDFs are generated in `analysis/reproduced/` from bundled numerical inputs, without MATLAB or external data downloads.
+
 ## Requirements
 
 | Dependency | Used for |

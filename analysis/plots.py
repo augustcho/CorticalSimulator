@@ -68,7 +68,7 @@ b.set(xlabel='Phase (rad)',xticks=np.linspace(-np.pi,np.pi,5),xticklabels=['âˆ’Ï
 save()
 d=np.load('data/model.npz')
 a,b,c,e=page(7,['Alpha power and response rate','Alpha frequency and reaction time','Phase at high alpha power','Phase at low alpha power'])
-from audit import profile,ci as bounds
+from figure_stats import profile,ci as bounds
 def show(ax,X,Y,normalize=False,mark="auto"):
  m,lo,hi=bounds(Y)
  curve(ax,X,z(m) if normalize else m,0,cs,np.maximum(0,np.array([m-lo,hi-m]))/(m.std(ddof=1) if normalize else 1),style="none" if mark=="o" else "-",mark=mark)

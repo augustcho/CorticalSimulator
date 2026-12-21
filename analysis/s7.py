@@ -47,7 +47,7 @@ for idx, (ax, (title, label, values)) in enumerate(zip(axes.flat, panels, strict
         indices = rng.integers(0, n, size=(100_000, n))
         low, high = np.percentile(values[indices].mean(axis=1), [2.5, 97.5], axis=0)
     if idx==0:
-        from audit import ci
+        from figure_stats import ci
         avg,low,high=ci(values)
     color = '#245985' if idx < 5 else '#4A5866'
     ax.axvline(10, color='#aaadb2', ls='--', lw=1.1, zorder=0)
